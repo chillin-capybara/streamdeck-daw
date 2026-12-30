@@ -1,0 +1,4 @@
+/target
+/plugin/*.sdPlugin/bin/
+*.streamDeckPlugin
+.DS_Store

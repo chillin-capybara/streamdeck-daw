@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.majorturtle.streamdeck-daw",
+  "Name": "DAW Control (HUI)",
+  "Version": "0.1.0.0",
+  "Author": "majorturtle",
+  "Description": "Stream Deck+ as a Pro Tools controller over HUI: volume, pan, sends, plug-ins and four faders. No extra software needed.",
+  "Icon": "imgs/plugin",
+  "Category": "DAW Control",
+  "CategoryIcon": "imgs/category",
+  "CodePath": "bin/streamdeck-daw",
+  "CodePathMac": "bin/streamdeck-daw",
+  "SDKVersion": 2,
+  "Software": { "MinimumVersion": "6.5" },
+  "OS": [{ "Platform": "mac", "MinimumVersion": "12" }],
+  "Actions": [
+    {
+      "UUID": "com.majorturtle.streamdeck-daw.dial",
+      "Name": "DAW Dial",
+      "Tooltip": "Put one on each of the 4 dials. Its function follows the selected mode.",
+      "Icon": "imgs/action-dial",
+      "Controllers": ["Encoder"],
+      "Encoder": {
+        "layout": "layouts/dial.json",
+        "Icon": "imgs/dial",
+        "TriggerDescription": {
+          "Rotate": "Adjust (hold + turn = fine)",
+          "Push": "Reset / mute / select",
+          "Touch": "Select track"
+        }
+      },
+      "States": [{ "Image": "imgs/dial" }],
+      "UserTitleEnabled": false,
+      "SupportedInMultiActions": false
+    },
+    {
+      "UUID": "com.majorturtle.streamdeck-daw.key",
+      "Name": "DAW Key",
+      "Tooltip": "Put one on each key. Top row = mode keys, second row = context keys.",
+      "Icon": "imgs/action-key",
+      "Controllers": ["Keypad"],
+      "States": [{ "Image": "imgs/key", "ShowTitle": false }],
+      "UserTitleEnabled": false,
+      "SupportedInMultiActions": false
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[package]
+name = "streamdeck-daw"
+description = "Stream Deck plugin: Stream Deck+ as a DAW controller (Pro Tools via HUI)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+daw-core.workspace = true
+daw-hui.workspace = true
+deck-controller.workspace = true
+streamdeck-sdk.workspace = true
+midi-io.workspace = true
+serde_json.workspace = true
+log.workspace = true
+
+[lints]
+workspace = true

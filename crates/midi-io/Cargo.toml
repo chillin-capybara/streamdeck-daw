@@ -1,0 +1,17 @@
+[package]
+name = "midi-io"
+description = "CoreMIDI virtual ports and port lookup (thin wrapper around midir)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+midir.workspace = true
+log.workspace = true
+
+[target.'cfg(target_os = "macos")'.dependencies]
+coremidi = "0.9"
+
+[lints]
+workspace = true

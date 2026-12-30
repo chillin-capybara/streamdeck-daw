@@ -1,0 +1,10 @@
+[package]
+name = "midi-wire"
+description = "MIDI 1.0 wire format: message model, streaming parser and encoder"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true

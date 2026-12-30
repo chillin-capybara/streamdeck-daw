@@ -1,0 +1,13 @@
+[package]
+name = "deck-controller"
+description = "Stream Deck+ control modes: maps dial/key input to DAW intents and DAW state to views"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+daw-core.workspace = true
+
+[lints]
+workspace = true
